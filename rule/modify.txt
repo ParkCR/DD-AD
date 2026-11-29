@@ -1,6 +1,6 @@
 [ADFS Adblock List]
 ! Title: modify.txt
-! Last Modified: 2026-11-29 00:39:24
+! Last Modified: 2026-11-29 13:57:33
 ! Homepage: https://github.com/ParkCR/DD-AD
 ! 👇This Part Merge from: DD-AD (/home/runner/work/DD-AD/DD-AD/rule/DD-AD.txt)
 ||*-ad.wtzw.com^
@@ -17,8 +17,6 @@
 ||api2.coolapk.com/v6/main/indexV8$replace=/{&quot;entityType&quot;:&quot;card&quot;\,&quot;entityTemplate&quot;:&quot;listCard&quot;.*?}&quot;}\,/ /
 /pangolin-sdk.*/
 ||*-ad.gskwai.com^
-! 👇This Part Merge from: 大圣净化 (https://raw.githubusercontent.com/jdlingyu/ad-wars/master/hosts)
-::1 localhost
 ! 👇This Part Merge from: AWAvenue-Ads-Rule (https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-hosts.txt)
 :: api-access.pangolin-sdk-toutiao2.com
 :: api.installer.xiaomi.com
@@ -998,6 +996,8 @@
 :: adscdn.baidu.com
 :: g.dtv.cn.miaozhen.com
 :: ykad-gateway.youku.com
+! 👇This Part Merge from: 大圣净化 (https://raw.githubusercontent.com/jdlingyu/ad-wars/master/hosts)
+::1 localhost
 ! 👇This Part Merge from: damengzhu (https://raw.githubusercontent.com/damengzhu/banad/main/hosts.txt)
 ## hosts does not support wildcard
 ! 👇This Part Merge from: Cats-Team AdBlock List Lite (https://raw.githubusercontent.com/Cats-Team/AdRules/main/adblock_lite.txt)
@@ -14573,7 +14573,6 @@ maxthon.cn##.top-right-pop-wrapper
 playno1.com##.eis_adv2
 le.com##.H-tg
 olx.pt,olx.ua#$#replace-fetch-response /("ListingSuccess","data":\\[(?:\\{"_nodeId":"bGVnYWN5QWR2ZXJ0Oj(?:(?!\\{"_nodeId":"bGVnYWN5QWR2ZXJ0Oj)[\\s\\S])*?\\},(?=\\{"_nodeId":"bGVnYWN5QWR2ZXJ0Oj)){24})(?:\\{"_nodeId":"bGVnYWN5QWR2ZXJ0Oj(?:(?!\\{"_nodeId":"bGVnYWN5QWR2ZXJ0Oj)[\\s\\S])*?\\},(?=\\{"_nodeId":"bGVnYWN5QWR2ZXJ0Oj)){1}/ '$1' /"promoted":\\[(?:[0-9]+,)*(?<!23,)24\\]/
-||57fx.com/img/20170508.jpg
 www.youtube.com,youtube-nocookie.com#$#skip-video 'video.html5-main-video' './/div[@id="player"]/div[@id]//div[contains(@class,"ad-interrupting")]';
 libaclub.com##.ui-list-item:has(> .ui-list-item-title > a[onclick^="SendAd"])
 gtaxscripting.blogspot.com#@##AdSense2
@@ -15149,7 +15148,6 @@ mcdulll.com##.pixnet-ad
 tripadvisor.com#$#hide-if-matches-xpath './/h2[@class][contains(text(),"Sponsored by")]/preceding::div[@data-vjs-player]/parent::div[not(@class)]'
 xxxtik.com###app-container
 hentai-flix.net##.trs_sticky_notice_text_box
-||576tv.com/Scripts/home.js
 hao123.com,jiegeng.com###siye
 weiyun001.com##.g-side-r > a[onclick^="onLogs"]
 hdmovie14.net#@#.text-ad-links
@@ -15207,6 +15205,7 @@ ruten.com.tw#@#.adslot
 sina.cn###midThreeAds
 tianya.cn###bbs_login_div
 ykxs.cc##a[href^="javascript"]
+mousetester.cn##.promos
 segmentfault.com###gridAd
 myshared.ru###download_form > .uk-margin-top[style]
 m.ifeng.com##div[class*="index_pageBottomBrand"]
@@ -18386,6 +18385,7 @@ kankan.com###modal-adv
 tw.beanfun.com###flybeanfun
 jianshu.com##div[class^=baidu-app-download]
 moredesi.com#$#abort-on-property-read __formatsGetters
+mousetester.cn##.sb
 ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com##.opr-xmas-game-container
 yigujin.cn###cebianlan img[src*="/tp/"]
 tuliu.com##.info-recommend
@@ -18953,6 +18953,7 @@ sohu.com###allseeList > .allsee-item.bd-wrap:has(> div > script)
 setn.com##.header-right-banner-b
 ithome.com###hd_float1
 rou.video##.grid > div[class^="col-span"]:has(> div[class] > div[id^="ts_ad_native"])
+tieba.baidu.com##.wake-app-btn
 hanyu.baidu.com###J_Suspens
 horoskopy.cz,kupi.cz,novinky.cz,sport.cz,super.cz##[data-oblohakava]
 videowood.tv#@#.textAd
@@ -19105,7 +19106,6 @@ onetv.cz##a[href*=";adfibeg="]
 wurst-client.tk#@#.adsbygoogle
 pornhub.*#$#override-property-read page_params.phxvv78t 1; abort-current-inline-script setTimeout embeddedAds
 goodto.com#$#replace-argument document.querySelector 0 DUrYulQrRTJOTA nonexistent; override-property-read as_loader_version true
-||57577.live^$csp=script-src
 jigsawexplorer.com#$#cookie-remover /adblocker/ true
 titlovi.com#@#.text-ad
 ifeng.com##[class^='index_bottom_box']
@@ -22806,6 +22806,7 @@ mathportal.org/temp/blocked/blockedCounter.php
 ||bdstatic.com^*/her/static/indexher/pkg/treasure.
 ||jianxun.io/ad/
 ||chazidian.com/mobile_general_
+||57577.live^$csp=script-src
 ||aliyuncs.com/vss/haotu.js
 ||api2.coolapk.com/v6/page/dataList$replace=/{"entityType":"card"\,"entityTemplate":"apkImageCard".*?\\u0022}"}\,/ /
 ||caikuu.com/ckimages/*_zg
@@ -22978,6 +22979,7 @@ mathportal.org/temp/blocked/blockedCounter.php
 ||camspic.com/imguang/*.gif
 ||dbmp4.com/js/foot.js
 ||aoji.cn/default/looyu/
+||57fx.com/img/20170508.jpg
 ||booking.com^$domain=honglingjin.co.uk|sunnylife.tw
 ||ettoday.net/style/video-ad/
 ||cngold.org/api/p?
@@ -23402,6 +23404,7 @@ mathportal.org/temp/blocked/blockedCounter.php
 ||cdn141.com/banner/adcards.
 ||hao123img.com/res/js/common/erjiAdv.
 ||j.sdqoi2d.com^$3p
+||576tv.com/Scripts/home.js
 ||itopdog.cn/itopdog/ad.js
 ||dobiez.com/statics/wap_v1/js/qwd.
 ||gladlythattoady.com^$script,domain=variety.com
