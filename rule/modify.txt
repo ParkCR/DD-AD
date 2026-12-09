@@ -1,6 +1,6 @@
 [ADFS Adblock List]
 ! Title: modify.txt
-! Last Modified: 2026-12-09 09:41:38
+! Last Modified: 2026-12-10 07:07:13
 ! Homepage: https://github.com/ParkCR/DD-AD
 ! 👇This Part Merge from: DD-AD (/home/runner/work/DD-AD/DD-AD/rule/DD-AD.txt)
 ||*-ad.wtzw.com^
@@ -1569,6 +1569,7 @@ fdc.com.cn##.yifangbanner
 duote.com,soft-down.net##.fast-down-btn
 18comic.ink,18comic.org,18comic.vip,comic18j-ada.work##div[data-group][data-width="300"]
 @@||ikea.cn^*/img/ads/
+chip.de##a:not([class]):not([id]):has(> span img[src*="quadro.burda-forward.de/ctf/"])
 cars.com##li>cars-banner-ad {remove:true;}
 douban.com##IFRAME[width='315']
 beppegrillo.it#@#div[id^="div-gpt-ad-"]
@@ -3723,7 +3724,6 @@ ahtv.cn##.l1
 40407.com###nei_fmt
 flipkart.com#$#hide-if-matches-xpath './/a[contains(@href,"_AD")][@style]/ancestor::div[contains(@class,"grid-formation")]/parent::div[@style]'; hide-if-matches-xpath './/a[contains(@href,"_AD")][@style]/ancestor::div[contains(@class,"grid-formation")]/parent::div[@style]/parent::div[@style]/parent::div[.//div[text()="Sponsored"]]'
 bigbigwork.com##.pinterestbox
-fx678.com##div[id^="dl_"]
 @@||aixifan.com/dotnet/20130418/script/fingerprint.
 /anti_ab.
 banjiajia.com##.register-box
@@ -12590,6 +12590,7 @@ ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com##.ecl-health-pageli
 ifoodie.tw##.ad-right-column-desktop
 xz.ccoo.cn##.index_banner
 macos-app.com#@##adsense
+gamepadla.com#$#abort-current-inline-script document.querySelector attachShadow
 szxx.com.cn###A0
 wapwenku.baidu.com,wk.baidu.com##.tout
 mangamint.com,mangabird.me#@#.ad728
@@ -13302,7 +13303,6 @@ splash.antipubfirefox.org##DIV[align="center"]
 ptbus.com##.content14
 yahoo.com##div[class*="bg-Ad"]
 vidhub.*##.pwd
-||52av.be^$popup,3p
 qzone.qq.com##.app-recommend
 vdianying.cc##div[style^="display:block !important;"]
 tvportugalhd.org,tvportugalhd.eu##.xbidv468
@@ -13412,6 +13412,7 @@ hqdoor.com##.index_newad
 m.huya.com##.blue_btn
 study.163.com###j-newpeople
 tigtag.com##div[id^="Home942x70_"]
+fx678.com##div[id^="dl_"]
 stocktwits.com#$#json-override isActive false applyRatio
 hotcopper.com.au#$#override-property-read Navigator.prototype.onLine false
 index.hr#$#abort-on-property-read as_-765194926; abort-on-property-read as_-696245495; abort-on-property-read as_-765194927; abort-on-property-read as_-696245496; abort-on-property-read as_3514412; abort-on-property-read as_1022624565
@@ -16302,6 +16303,7 @@ www.facebook.com,web.facebook.com#$#hide-if-contains '/(?:Sponsored|Ad|Sponsoris
 hao.360.cn###festival-theme > .left-entry
 haysexvn.shop#$#abort-current-inline-script document.addEventListener adx
 sina.cn##span[class*=callApp]
+gamepadla.com##.pMain ~ div:not([class])[style*="aspect-ratio"]
 leakgallery.com##a[rel~="sponsored"]
 timedg.com##.topCrossAd
 jable.tv##.uu-ads
@@ -16822,7 +16824,6 @@ huya.com##.tt[style*="1200px"]
 gfan.com##.dl_AD
 oschina.net##.mayun-jj
 zhihu.com##.zhihuAdvert-MBanner-wordDownload
-||5278.mobi/aa/
 happymh.com##[src="https://c.nationaltcm.com/ad/tm1111dd.png"]
 kuaibao.qq.com##.slider-box
 lenovo.com.cn##.game-bd
@@ -17505,7 +17506,6 @@ iqiyi.com##.banner980
 liaoningmovie.net##.ad_panelAR
 kupi.cz,novinky.cz,sport.cz,super.cz##.oktagram_image
 orsoon.com###new-actentry
-||5278.cc/js/check.js
 shejidaren.com##.AND
 maidi.me###diy15
 my0511.com###duilianleftdiv
@@ -17592,6 +17592,7 @@ jianshu.com##.top
 hao.360.cn,hao.360.com###plane > .plane-hd
 super.cz#$#json-override ads emptyArray
 jq-school.com##.setfarme:nth-child(7)
+gamepadla.com##.pMain:has(> .relative > div:empty)
 online.dramacafe.in##BODY > DIV[style^="background-color: rgb(251, 236, 173); position: fixed;"]
 savevideo.me##div[id^="ads_notice_"]
 wwww.idnes.cz#?#div.r-main:-abp-has(div.r-body)
@@ -19112,6 +19113,7 @@ wurst-client.tk#@#.adsbygoogle
 goodto.com#$#replace-argument document.querySelector 0 DUrYulQrRTJOTA nonexistent; override-property-read as_loader_version true
 jigsawexplorer.com#$#cookie-remover /adblocker/ true
 titlovi.com#@#.text-ad
+gamepadla.com##.padList > .gamepadCard:not([data-slug])
 ifeng.com##[class^='index_bottom_box']
 jiayongluyou.com##.widget_image_myimg
 youtube.com##ytd-engagement-panel-section-list-renderer[target-id^="engagement-panel-ads"]
@@ -19129,7 +19131,6 @@ weishangshijie.cn##.w_bzb_1
 so.douyin.com##[class*='h5-ad-']
 gotrip.hk##.oath-lrec-player
 so.com##.windisplayCell
-||52996.me/upload/ad/$media,redirect=noop-1s.mp4
 streaminporn.com,gaypornmasters.com#@##adsense
 xueqiu.com##div[class$="__ad"]
 qudao.com###wechat
@@ -21120,6 +21121,7 @@ mathportal.org/temp/blocked/blockedCounter.php
 ||citysbs.com/no/*/980x
 ||78dm.net/acg_201*_1680
 ||dodo8.com/template/*/images/g_js/
+||5278.mobi/aa/
 ||e23.cn/js/aaa.js
 ||g.rexian.net.cn/js/
 ||jishulink.com/jishulink/searching/ad/get?
@@ -21453,7 +21455,6 @@ mathportal.org/temp/blocked/blockedCounter.php
 ||ali213.net/static/js/kv
 ||jingwuhotel.com/static/xbiquge
 ||gg163.net/js/gg163ad.js
-||juapp5.com/geek_image/chaopai.jpeg
 ||fengbuy.com/recommend-new.
 ||docin.com/docin_adv/
 ||d3awx1l7oivs5m.cloudfront.net^$script,image
@@ -21587,6 +21588,7 @@ mathportal.org/temp/blocked/blockedCounter.php
 ||jmcomic.asia/iframe_*&idzone=
 ||biqiuge5.org/mo.
 ||d2t7a3zbo166a9.cloudfront.net^$script,image
+||5278.cc/js/check.js
 ||962.net/show/down_
 ||feedou.com/nzq/style/pc/js/popbig.js
 ||iqshw.com/d/js/m/thea
@@ -21970,6 +21972,7 @@ mathportal.org/temp/blocked/blockedCounter.php
 ||d1.yingyongge.com/production/*/production/ihth.js
 ||csdnimg.cn^*#/preview/
 ||dieka888.com/app_ad/
+||52av.be^$popup,3p
 ||evenyippee.com^$domain=kuruma-news.jp
 ||hahamx.cn/images/banner/
 ||dytt8.net/jsd
@@ -22737,6 +22740,7 @@ mathportal.org/temp/blocked/blockedCounter.php
 ||dftoutiao.com/dfpcitv/pcitv?jsonpcallback=
 ||grubbytrain.com^$domain=doviz.com
 ||howtoremoveadblock.com/js/adblock-detector.js$script
+||52996.me/upload/ad/$media,redirect=noop-1s.mp4
 ||jishulink.com/images/activity/invite_
 ||guahao.cn/blank.gif?
 ||biqivge.cc/js/p
@@ -22966,7 +22970,6 @@ mathportal.org/temp/blocked/blockedCounter.php
 ||jingujie.com/public/jgj_
 ||house365.com/js/lbpopup.js
 ||btpian.com/static/*960.js
-||juandou.com^$3p
 ||download.2345.cn/2345yd1/apk/
 ||chinaz.com/2020/0306/2020030616083756.jpg
 ||chok8.com/statics/ad/
@@ -25165,6 +25168,7 @@ mathportal.org/temp/blocked/blockedCounter.php
 ||news.cn/imgad/
 ||tomsguide.com^$csp=script-src-attr 'none'
 ||mvcat.com/sitefiles/services/cms/adv/
+||juandou.com^$3p
 ||www.pkmp*.xyz/template/piankuwap/js/afoot.js
 ||s.yimg.com/ma/auc/common/js/ext_y_straas_shell_*.js$domain=tw.bid.yahoo.com
 ||szfcol.com/images/wxright240.jpg
@@ -25361,6 +25365,7 @@ mathportal.org/temp/blocked/blockedCounter.php
 ||res.taotu.org/adimages/
 ||sasadown.cn/ad/
 ||w3cschool.cn/attachments/image/20170919/1505817817281252.jpg
+||juapp5.com/geek_image/chaopai.jpeg
 ||uuu9.com/photolog.html
 ||supfree.net/poland/mobile.js
 ||tableleaders.com^$domain=addictinggames.com|convertcase.net|coolmathgames.com|dailykos.com|danslescoulisses.com|deseret.com|eater.com|gamebanana.com|gameslantern.com|hayertv.com|icy-veins.com|knowyourmeme.com|prydwen.gg|sporcle.com|the-independent.com|wowhead.com|boredpanda.com|nj.com|theweathernetwork.com|wusa9.com|11alive.com|9news.com|kgw.com|denofgeek.com|ebaumsworld.com|weather.com|10tv.com|12news.com|13newsnow.com|13wmaz.com|arcwestmichigan.com|cbs19.tv|dailypassport.com|guideauto.com|historyfacts.com|kagstv.com|kare11.com|kcentv.com|khou.com|kiiitv.com|kvue.com|localmemphis.com|mediaite.com|myfoxzone.com|nbcsports.com|nightlife.ca|quizdaily.com|rocketcitynow.com|telemundoaustin.com|thv11.com|tonbarbier.com|wbir.com|wcnc.com|weareiowa.com|wfaa.com|wfmynews2.com|wgrz.com|wkyc.com|wltx.com|wnep.com|worddaily.com|wordgenius.com|wqad.com|wwltv.com
