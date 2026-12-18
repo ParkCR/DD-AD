@@ -1,6 +1,6 @@
 [ADFS Adblock List]
 ! Title: modify.txt
-! Last Modified: 2026-12-18 12:13:52
+! Last Modified: 2026-12-18 22:44:02
 ! Homepage: https://github.com/ParkCR/DD-AD
 ! 👇This Part Merge from: DD-AD (/home/runner/work/DD-AD/DD-AD/rule/DD-AD.txt)
 ||*-ad.wtzw.com^
@@ -17,6 +17,8 @@
 ||api2.coolapk.com/v6/main/indexV8$replace=/{&quot;entityType&quot;:&quot;card&quot;\,&quot;entityTemplate&quot;:&quot;listCard&quot;.*?}&quot;}\,/ /
 /pangolin-sdk.*/
 ||*-ad.gskwai.com^
+! 👇This Part Merge from: 大圣净化 (https://raw.githubusercontent.com/jdlingyu/ad-wars/master/hosts)
+::1 localhost
 ! 👇This Part Merge from: AWAvenue-Ads-Rule (https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-hosts.txt)
 :: api-access.pangolin-sdk-toutiao2.com
 :: api.installer.xiaomi.com
@@ -296,7 +298,6 @@
 :: api-ad-product.huxiu.com
 :: cdn-f.adsmoloco.com
 :: sdkoptedge.chinanetcenter.com
-::1 localhost
 :: dsplog-adnet.vivo.com.cn
 :: micro-xdb.com
 :: logservice1.hicloud.com
@@ -996,8 +997,6 @@
 :: adscdn.baidu.com
 :: g.dtv.cn.miaozhen.com
 :: ykad-gateway.youku.com
-! 👇This Part Merge from: damengzhu (https://raw.githubusercontent.com/damengzhu/banad/main/hosts.txt)
-## hosts does not support wildcard
 ! 👇This Part Merge from: Cats-Team AdBlock List Lite (https://raw.githubusercontent.com/Cats-Team/AdRules/main/adblock_lite.txt)
 @@||shippuden.tv/gkplugins_license.swf
 ##div.poi-row a > IMG[width='100%'][height='auto'][src]
@@ -4392,7 +4391,6 @@ fichier.net#@##contentAd
 @@||live.b8b8.tv/watch/js/adview*.js$script,~third-party
 @@||520click.com/ad.php$domain=520cc.cc
 @@||smartadserver.com/config.js$script,domain=comics-sanctuary.com
-buomtv.guru,sexmoihay.net,animehay18.site,cliphot69.garden,phimsexmoi3xs.net,damconuong.cafe,demo.14412882.com,doctruyen3qhub.co,dualeotruyentj.com,hentaivkl.pro,hhtq5.vip,qmanga.art,javtiful.com,luottruyen22.com,lxmanga.top,misskon.com,mupsexphim.com,phim18hd.site,www.baprang1.com,hotphimxxxhay.com,quatvn.here,sayhentai.cx,ftscontent.com,sexdiary.club,streamvl.top,truyenqqko.com,truyenvn.sbs,vevocloud.com,viet69.nz,viet69vn.at,sexviet88z.org,www.sieutamphim.cloud,yurineko.*#$#abort-current-inline-script WebAssembly instantiate
 bingfeng.tw###adbt
 cekresi.com##.pleasehideadblkuc.popio
 ###leftCouple
@@ -5445,6 +5443,7 @@ funandnews.de#$#replace-outbound-value Response.prototype.text '/(Array[.]of[(]|
 @@||krs-online.com.pl/js/showads.js$script
 /avshow_cn1.gif
 a9vg.com###guide-download
+buomtv.guru,sexmoihay.net,animehay18.site,cliphot69.digital,phimsexmoi3xs.net,damconuong.cafe,demo.14412882.com,doctruyen3qhub.co,dualeotruyentj.com,hentaivkl.pro,hhtq5.vip,qmanga.art,javtiful.com,luottruyen22.com,lxmanga.top,misskon.com,mupsexphim.com,phim18hd.site,www.baprang1.com,hotphimxxxhay.com,quatvn.here,sayhentai.cx,ftscontent.com,sexdiary.club,streamvl.top,truyenqqko.com,truyenvn.sbs,vevocloud.com,viet69.limo,viet69vn.at,sexviet88z.org,www.sieutamphim.cloud,yurineko.*#$#abort-current-inline-script WebAssembly instantiate
 /^(mon|tue|wed|thu|fri|sat|sun)\d{1,2}\.\w{2}\d{1,6}\w{4}\.com$/
 china.cn##.feeds
 aiyuke.com###Playerpad
@@ -8490,6 +8489,7 @@ dramafren.org#$#prevent-window-open /otieu/ 2 iframe
 @@||bild.de^$elemhide
 @@||static.doubleclick.net/instream/ad_status.js$domain=investing.com
 .com/17*?rid=17$third-party
+/player/html.php?aid=*&video_id=*&referer=https*xnhau.hot*^$domain=xnhau.rip
 .com/adv1/?q=
 @@||daxiaamu.com^$generichide
 csdn.net##.sidecolumn-vip
@@ -10315,7 +10315,6 @@ blog.163.com##.postadlayer
 .xyz/z/*/code.js$script,3p
 ##A[href*=".com/?Agent="]
 baixing.com##.red-package
-/player/html.php?aid=*&video_id=*&referer=https*xnhau.hot*^$domain=xnhau.nz
 @@||ananas.chaoxing.com^*video/ad/
 elahmad.com#@##adblock
 /^https:\/\/[a-z]+-[a-z]+\.([a-z0-9-]+\.)*[a-z]+\/[a-z0-9]{4,8}\.js$/$script,third-party,domain=bedienungsanleitu.ng|bruksanvisni.ng|bruksanvisningpdf.no|handleidi.ng|hasznalati-utasitasok.hu|huang-dan.vn|instrukcjaobslugipdf.pl|juhend.ee|kayttooh.je|kullanimkilavuzu.com.tr|manual.ar|manual.bo|manual.com.ve|manual.cr|manualdeinstructiuni.ro|manual.do|manual.ec|manualeduso.it|manualeitaliano.it|manuales.com.co|manuales.mx|manual.gt|manual.hn|manual.md|manual.nz|manual.pa|manualpdf.cl|manualpdf.co.il|manualpdf.com.br|manualpdf.es|manualpdf.in|manualpdf.pt|manualpdf.us|manual.pe|manua.ls|manuals.ca|manuals.co.uk|manualsearcher.com|manual.sv|manualypdf.cz|modesdemploi.fr|pdfmanualer.dk|petunjuk.co.id|prirocnikpdf.si|prirucky.sk|prirucnici.hr|rokasgramataspdf.lv|uputstvo.rs|usermanuals.au|vadovaspdf.lt|xn----2lbcmca4cdtsdb1c.gr|xn--80aaexjatkpdggghih8b1a2yhv.com.ua|xn--80adah2aybmok5f.bg|xn--80aweql3c59aea5q.xn--80ao21a|xn--cck4d8b3a5a.jp|xn--pgbibcr5haie7b.xn--ngbc5azd|xn--vg1b14l6tk.xn--3e0b707e
@@ -11846,6 +11845,7 @@ pausemusicale.com#$#hide-if-matches-xpath './/div[contains(@id,"hit-inc-")][@sty
 m.hupu.com##[class^="show_ad"]
 hupu.com##.voteIndex
 olx.kz,olx.uz#$#replace-fetch-response /("data":\\[(?:\\{"id":\\d+,"url":"(?:(?!\\{"id":\\d+,"url":")[\\s\\S])*?\\},(?=\\{"id":\\d+,"url":")){12})(?:\\{"id":\\d+,"url":"(?:(?!\\{"id":\\d+,"url":")[\\s\\S])*?\\},(?=\\{"id":\\d+,"url":")){2}/ '$1' /"promoted":\\[(?:[0-9]+,)*(?<!11,)12,13\\]/
+giovang.cash#$#json-prune 0.default_ads_video
 to8to.com##.kgjr-wrap
 qxfun.com###reward-me > figure:nth-child(n+2)
 sina.cn##.appOnly_card
@@ -14141,7 +14141,6 @@ taobao.com##.item-ad
 vgtime.com##.vgart_top
 toy-people.com##.rightAd_300250
 ifooday.cn##.myzs
-giovang.hair#$#json-prune 0.default_ads_video
 ifanr.com##.js-download-link-another
 voici.fr,femmeactuelle.fr,caminteresse.fr#$#json-override isActive false isUnregistered
 mafengwo.cn###smartGuideFeng
@@ -14453,7 +14452,6 @@ huya.com###template
 m.bilibili.com##.open-app.weakened
 plus28.com##div[style="width:270px; height:180px;"]
 udn.com##div[class*="edn-ads"]
-xnhau.nz#$#prevent-listener click /acquirecardedsullen|POPUNDER_INTERVAL|lastPopunderTime/; abort-current-inline-script document.addEventListener lastPopunderTime;
 tw.stock.yahoo.com##div[id*="AdWrapper"]
 gogi.in#@#.pub300x250
 xuite.net##.articleExtAd
@@ -14979,6 +14977,7 @@ omegascans.org#$#abort-on-property-read window.__adFormats
 mydrivers.com###track-link
 gdmm.com###hd > .wp > .module
 momtastic.com#$#abort-on-property-write YXNfZXNzZW50aWFsbW9tdGFzdGljLmNvbQ; abort-on-property-write YXNfZXNzZW50aWFsd3d3Lm1vbXRhc3RpYy5jb20
+xnhau.rip#$#prevent-listener click /acquirecardedsullen|POPUNDER_INTERVAL|lastPopunderTime/; abort-current-inline-script document.addEventListener lastPopunderTime;
 tieba.baidu.com##.tbui_slideshow_slide
 ||26gg.bnq86.com^$3p
 goodto.com#$#json-override isActive false isUnregistered
@@ -17307,6 +17306,7 @@ qiuziti.com##a[href^="https://www.hellofont.cn/"] > img
 lenovo.com.cn##.imgNewText:has(> footer > .info > .source:contains(/广告/))
 udn.com##.ad_mask
 winandmac.com,nicekkk.com###custom_html-3
+xnhau.rip#$#prevent-window-open /^/
 ||20mao.com/js/sj.
 ||26img.com/nnn2/189guding.js
 huavod.com,huavod.net##div[style="margin:2px 0;"] > a.item > img[src^="https://static.okokserver.com/uploads/"]
@@ -19053,7 +19053,6 @@ sogou.com###appNewsBtn
 qq.com##.adbutton-Aritcle-QQ
 gkstk.com##.layui-layer-shade
 pornhub.com,tube8.fr,tube8.es,tube8.com###abAlert
-xnhau.nz#$#prevent-window-open /^/
 runoob.com###sidebar-right-re
 m1xdrop.*#$#abort-current-inline-script document.createElement; abort-on-property-read window.open;
 gaytxxx.com,transtxxx.com,txxx.com#$#abort-current-inline-script adver; abort-on-property-read ExoLoader; json-prune '0.ad_network';
@@ -23547,6 +23546,8 @@ mathportal.org/temp/blocked/blockedCounter.php
 ||fm086.com/Plugins/search
 ||86uk.com/uploads/*0x
 ||html-load.com^$script,domain=hk01.com
+! 👇This Part Merge from: damengzhu (https://raw.githubusercontent.com/damengzhu/banad/main/hosts.txt)
+## hosts does not support wildcard
 ! 👇This Part Merge from: Cats-Team AdBlock List Lite (https://raw.githubusercontent.com/Cats-Team/AdRules/main/adblock_lite.txt)
 ||loli.net/2019/04/24/5cc0027b4f2f1.png
 ||qq.com/minivideo_v1/vd/res/enttencentvideo.xml
@@ -24307,7 +24308,6 @@ mathportal.org/temp/blocked/blockedCounter.php
 ||lzyysw.com/upload/
 ||qy0.ru/data/game/
 ||nownews.com/assets/js/setAds.js
-||ypojie.com/wp-content/uploads/*.js
 ||licai18.com/pic/article/*.gif
 ||wzbaohe.com/imgadnew/midad.js
 ||qdross.com/vip/
@@ -24380,7 +24380,6 @@ mathportal.org/temp/blocked/blockedCounter.php
 ||moegirl.org.cn/insight/MoegirlInsight.
 ||rmhfrtnd.com^$3p
 ||longzhu.com/i/api/videos/dailyRecommend?
-||yp868.com/js/54h/
 ||x360xs.com/tops/
 ||sina.com.cn/other/src/app/SFANewVersionPop.js
 ||yjcf360.com/ad.
@@ -26147,6 +26146,7 @@ mathportal.org/temp/blocked/blockedCounter.php
 ||yxdown.com/cj/
 ||zhenbuka*/statics/js/toastr/jquery.toast.js
 ||zbcdn.net/__uvjgyw/slb.default.js
+||ypojie.com/wp-content/uploads/*.js
 ||zhev.com.cn/file/weixin/
 ||zol.com.cn/adrs/
 ||yximgs.com/bs2/adcarsku/sku1563a96c-38ca-4563-a4b5-522208113126.
@@ -26190,6 +26190,7 @@ mathportal.org/temp/blocked/blockedCounter.php
 ||yzpsb.net/js/jquery.
 ~sinaimg.cn##a > img[width="960"][src*=".sinaimg."]
 ||zhzyw.com/js/InsertJS.js
+||yp868.com/js/54h/
 ||zuiacg.com/images/client/
 ||yuntue.com/zb_users/plugin/MoreLinks*.php
 ~sinaimg.cn##a > img[src*=".sinaimg."][src$=".gif"][style*="width:960"]
